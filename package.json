@@ -1,0 +1,9 @@
+{
+  "name": "knowledge-base",
+  "version": "1.0.0",
+  "description": "Personal knowledge base: catatan .md jadi situs statis, bisa di-host gratis di GitHub Pages",
+  "main": "generate.js",
+  "scripts": {
+    "build": "node generate.js"
+  }
+}
