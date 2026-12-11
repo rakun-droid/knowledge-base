@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output — 'dist/' sengaja di-commit untuk GitHub Pages (gh-pages)
+# kalau tidak dipakai untuk Pages, hapus baris komentar ini lalu abaikan: /dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Log
+*.log
+npm-debug.log*
